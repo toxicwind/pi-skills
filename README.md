@@ -1,7 +1,7 @@
 # pi-skills (DEPRECATED)
 
 Superseded by **azurite** (`@geode/azurite`) — the single skills SSOT at
-`/home/toxic/pens/geode/products/azurite/skills`, wired to `~/.tau/skills`.
+`/home/toxic/pens/control-plane/skillfolio/skills`, wired to `~/.tau/skills`.
 
 pi-skills content (extensions/code-simplifier.ts, extensions/nu-user-bash.ts,
 themes/cobalt2.json) has been merged into azurite/skills:
